@@ -1,0 +1,239 @@
+[
+    {
+        "Id": "b7897c4b947ed7a27f8d532f88ca67fabfc11a11c3444a2609258dc88f3fbce4",
+        "Created": "2026-08-22T05:33:55.43606916Z",
+        "Path": "java",
+        "Args": [
+            "-jar",
+            "/app/app.jar"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 10375,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-08-22T05:34:01.628524726Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:7ca215ce0fa39cdcbbcbc8665cb271676e50d17e8bd2db752348bd5e9ad8614f",
+        "ResolvConfPath": "/var/snap/docker/common/var-lib-docker/containers/b7897c4b947ed7a27f8d532f88ca67fabfc11a11c3444a2609258dc88f3fbce4/resolv.conf",
+        "HostnamePath": "/var/snap/docker/common/var-lib-docker/containers/b7897c4b947ed7a27f8d532f88ca67fabfc11a11c3444a2609258dc88f3fbce4/hostname",
+        "HostsPath": "/var/snap/docker/common/var-lib-docker/containers/b7897c4b947ed7a27f8d532f88ca67fabfc11a11c3444a2609258dc88f3fbce4/hosts",
+        "LogPath": "/var/snap/docker/common/var-lib-docker/containers/b7897c4b947ed7a27f8d532f88ca67fabfc11a11c3444a2609258dc88f3fbce4/b7897c4b947ed7a27f8d532f88ca67fabfc11a11c3444a2609258dc88f3fbce4-json.log",
+        "Name": "/wordgame-app",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "wordgame-backend_default",
+            "PortBindings": {
+                "8080/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "b7897c4b947ed7a27f8d532f88ca67fabfc11a11c3444a2609258dc88f3fbce4",
+                "LowerDir": "/var/snap/docker/common/var-lib-docker/overlay2/7323e9d7af085abc18bc2f260c76a4d0d9827638a3cbd35d4da2fd270572923e-init/diff:/var/snap/docker/common/var-lib-docker/overlay2/mtshpya7t6oyo3qjbs9vx66kd/diff:/var/snap/docker/common/var-lib-docker/overlay2/dwolvpnzza6hbj763xvoflovj/diff:/var/snap/docker/common/var-lib-docker/overlay2/ec32e27e8477878cb6bbc445dcb39dc7686c1936854aab5aaedd19e090b5e271/diff:/var/snap/docker/common/var-lib-docker/overlay2/33b7f8bb0e6ca23f49307bbe58f4e0562b0a4e41e11a12a8b054e9b32a5299b8/diff:/var/snap/docker/common/var-lib-docker/overlay2/fc1a44a250c8b033865df3f8f14db3e73dfccce738f5e326564179849c39f74b/diff:/var/snap/docker/common/var-lib-docker/overlay2/e6e39cadd3e670b4598f4e9c63d34ad1d9d104575f10e79c2309a6976b94aae8/diff:/var/snap/docker/common/var-lib-docker/overlay2/8d653ae743b44005f96d1b42bf1ef5c5c79e7ea82bd4a9147acb4edd1f09b8ec/diff",
+                "MergedDir": "/var/snap/docker/common/var-lib-docker/overlay2/7323e9d7af085abc18bc2f260c76a4d0d9827638a3cbd35d4da2fd270572923e/merged",
+                "UpperDir": "/var/snap/docker/common/var-lib-docker/overlay2/7323e9d7af085abc18bc2f260c76a4d0d9827638a3cbd35d4da2fd270572923e/diff",
+                "WorkDir": "/var/snap/docker/common/var-lib-docker/overlay2/7323e9d7af085abc18bc2f260c76a4d0d9827638a3cbd35d4da2fd270572923e/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "b7897c4b947e",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "8080/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "DB_URL=jdbc:postgresql://postgres:5432/wordgame",
+                "DB_USERNAME=postgres",
+                "DB_PASSWORD=postgres",
+                "REDIS_HOST=redis",
+                "REDIS_PORT=6379",
+                "JWT_SECRET=docker-compose-dev-secret-change-me-in-production-min-256-bits-long",
+                "PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "JAVA_HOME=/opt/java/openjdk",
+                "LANG=en_US.UTF-8",
+                "LANGUAGE=en_US:en",
+                "LC_ALL=en_US.UTF-8",
+                "JAVA_VERSION=jdk-21.0.12+8"
+            ],
+            "Cmd": null,
+            "Image": "wordgame-backend-app",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": [
+                "java",
+                "-jar",
+                "/app/app.jar"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "f3129330f34ba54fac33cdb2827e6886b3b620de40e23d1f6570dde5b189f20f",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "postgres:service_healthy:false,redis:service_healthy:false",
+                "com.docker.compose.image": "sha256:7ca215ce0fa39cdcbbcbc8665cb271676e50d17e8bd2db752348bd5e9ad8614f",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "wordgame-backend",
+                "com.docker.compose.project.config_files": "/mnt/e/chandan-project/work/wordgame-backend/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/mnt/e/chandan-project/work/wordgame-backend",
+                "com.docker.compose.service": "app",
+                "com.docker.compose.version": "5.1.3"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "98f222a89254a687cf632817c38dd8f9af2dcac69bf52225ead213bdf1e879d5",
+            "SandboxKey": "/run/snap.docker/netns/98f222a89254",
+            "Ports": {
+                "8080/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "8080"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "8080"
+                    }
+                ]
+            },
+            "Networks": {
+                "wordgame-backend_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "wordgame-app",
+                        "app"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "77586f57319ba97175f0740466aa3451b827f5bd036b6b7ad63faf948a64bad2",
+                    "EndpointID": "e3d84a5263f1ffd3f4079f67371c3d7242ca32e2524a27968140b30990472abb",
+                    "Gateway": "172.18.0.1",
+                    "IPAddress": "172.18.0.4",
+                    "MacAddress": "ee:8c:96:da:e5:1b",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "wordgame-app",
+                        "app",
+                        "b7897c4b947e"
+                    ]
+                }
+            }
+        }
+    }
+]

@@ -1,0 +1,59 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: wordgame-backend
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/wordgame}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      # Schema is owned by Flyway migrations; Hibernate only validates it matches the entities.
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+    open-in-view: false
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      timeout: 2000ms
+
+logging:
+  level:
+    com.wordgame: INFO
+    org.springframework.security: WARN
+
+# --- Application-specific configuration ---
+game:
+  dictionary:
+    # Classpath location of the newline-delimited dictionary (~73k real English words, 3-15 letters, uppercased)
+    path: dictionary/words.txt
+  session:
+    # How long an IN_PROGRESS session survives in Redis before it must be re-hydrated from Postgres
+    cache-ttl-minutes: ${SESSION_CACHE_TTL_MINUTES:120}
+  scoring:
+    three-letter-points: 100
+    four-letter-points: 200
+    five-plus-per-letter-points: 150
+    pangram-bonus: 500
+
+jwt:
+  secret: ${JWT_SECRET:change-this-to-a-long-random-secret-in-production-min-256-bits}
+  expiration-ms: ${JWT_EXPIRATION_MS:86400000}   # 24h
