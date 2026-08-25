@@ -7,3 +7,6 @@ target/
 .DS_Store
 .env
 HELP.md
+
+node_modules/
+tools/
